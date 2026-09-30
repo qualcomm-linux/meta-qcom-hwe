@@ -7,7 +7,7 @@ DESCRIPTION = "Recipe to install video firmware files on rootfs"
 
 PBT_ARCH = "armv8-2a"
 
-ARMV8_SHA256SUM = "c6647b275357e63bbfe2ad50d6e976730d4223ec529339f538453ec430db726f"
+ARMV8_SHA256SUM = "457718e4b8e9e253a2c82d335d988ac2cc1975c2a888ec1757f2dc532ae3a512"
 SRC_URI[armv8-2a.sha256sum] = "${ARMV8_SHA256SUM}"
 
 SRC_URI = "${PBT_ARTIFACTORY}/${PBT_BUILD_ID}/${PBT_BIN_PATH}/${BPN}_${PV}_${PBT_ARCH}.tar.gz;name=${PBT_ARCH}"

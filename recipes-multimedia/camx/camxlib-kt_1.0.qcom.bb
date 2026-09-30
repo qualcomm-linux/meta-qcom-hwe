@@ -9,7 +9,7 @@ DEPENDS += "syslog-plumber chicdk-autogen-kt glib-2.0 property-vault camxapi-kt 
 
 RDEPENDS:${PN} += "cameradlkm"
 
-QCM6490_SHA256SUM = "8d49ba57898e3d0cdfcc8f8f4b96a6aafae32b9c819dab5072966c9536f69b8c"
+QCM6490_SHA256SUM = "90f7f1c95bf817bd54c0a17df1b907a4c0415591ba5b8a847baffa4cebbe2aa9"
 
 SRC_URI[qcm6490.sha256sum] = "${QCM6490_SHA256SUM}"
 

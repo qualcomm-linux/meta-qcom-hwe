@@ -7,8 +7,8 @@ DESCRIPTION = "Sensors-services Library"
 
 DEPENDS += "glib-2.0 property-vault syslog-plumber protobuf qcom-sensors-utils fastrpc"
 
-QCM6490_SHA256SUM = "c75763e2ed752dffa95a3692093b00e8e7fc0a920a2df2f10652a46d2d551ee7"
-QCS615_SHA256SUM = "2ab650fb502bc58d9f21da8cbb69850e4cbf5ad3c8df0df413a4d8862c69b7fe"
+QCM6490_SHA256SUM = "3cdf23fb69328f41a057b27dba3b4c8ada36a9a22062a3180b56b37f5d5c5eb0"
+QCS615_SHA256SUM = "8d9687adc43e4248e2166469dc121e3be8c64326084e7edf4ca4647828d1c100"
 
 SRC_URI[qcm6490.sha256sum] = "${QCM6490_SHA256SUM}"
 SRC_URI[qcs615.sha256sum] = "${QCS615_SHA256SUM}"

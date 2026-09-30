@@ -9,7 +9,7 @@ DEPENDS += "fastrpc qcom-libvmmem securemsm-features"
 
 PBT_ARCH = "aarch64"
 
-AARCH64_SHA256SUM = "bb6eceed2e901f03bd3638c5f43e83e923c67b06d0bf1736017f85dd5aa0736c"
+AARCH64_SHA256SUM = "7cbf0cd5aa9219699a6a604f757e98485ce970bb8ea01c3ca251c02461a62010"
 SRC_URI[aarch64.sha256sum] = "${AARCH64_SHA256SUM}"
 
 SRC_URI = "${PBT_ARTIFACTORY}/${PBT_BUILD_ID}/${PBT_BIN_PATH}/${BPN}_${PV}_${PBT_ARCH}.tar.gz;name=${PBT_ARCH}"

@@ -7,7 +7,7 @@ DESCRIPTION = "libsdmextension Library"
 
 DEPENDS += "qcom-display-hal-linux jsoncpp glib-2.0 qcom-display-color-linux property-vault libdrm openssl linux-kernel-qcom-headers syslog-plumber"
 
-QCM6490_SHA256SUM = "58276374ab07509b400cd26c13a98efb57fc3d1ed799880926db013b43c06038"
+QCM6490_SHA256SUM = "6b8df6b6756f9d03d7104231ccb1d2284edb9eae21b8309beca9880be608e8c3"
 
 SRC_URI[qcm6490.sha256sum] = "${QCM6490_SHA256SUM}"
 
@@ -19,4 +19,3 @@ FILES:${PN}  += " ${libdir}/* "
 FILES:${PN}-dev  = " ${includedir}/* "
 FILES:${PN}-dbg  = " ${libdir}/.debug/* "
 INSANE_SKIP:${PN} = "dev-so"
-

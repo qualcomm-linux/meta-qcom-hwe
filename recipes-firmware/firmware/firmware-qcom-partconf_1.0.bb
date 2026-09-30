@@ -8,9 +8,9 @@ PROVIDES += "virtual/partconf"
 
 SRC_URI ="${FW_ARTIFACTORY}/${FW_BUILD_ID}/${FW_BIN_PATH}/${BOOTBINARIES}.zip;name=${PBT_ARCH}"
 
-SRC_URI[qcm6490.sha256sum] = "f51dc0a44d40532353d4aa31ac492bd5f52514100820f0203abeab6012a6bd85"
-SRC_URI[qcs9100.sha256sum] = "f9e2ee53338653c816cc3dbed1fd07fa1e09b2dbb5dd7fc80217f0efce72f2d1"
-SRC_URI[qcs8300.sha256sum] = "df72d6ba5f0fecf49121c3f435fef2f2c041acffd2035c53f53744104cbaea4e"
+SRC_URI[qcm6490.sha256sum] = "8b0fb376e57eb4283b8457f9c991bd853c609e1a70c5e1637b7816733f8ffbd6"
+SRC_URI[qcs9100.sha256sum] = "e125ada60b6e3dfe2a76b3bc2153c87dc4aea3619110b6d5add1e46743cd07c6"
+SRC_URI[qcs8300.sha256sum] = "23c5e63351d0b4a92afc36edf1b571caf65a5af148f451f98e0b3006302c0d15"
 SRC_URI[qcs615.sha256sum]  = "a5cd09352d760699ca79d76b28a20f6519db8d2c3b121074c15235d01f7e3a76"
 
 include firmware-common.inc

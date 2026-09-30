@@ -1,11 +1,11 @@
 FW_ARTIFACTORY = "https://softwarecenter.qualcomm.com/nexus/generic/product/chip/software-product-family/Qualcomm_Linux.SPF.1.0/qualcomm_linux.spf.1.0-test-device-public"
-FW_BUILD_ID    = "r1.0_00131.0/QCM6490.LE.1.0"
+FW_BUILD_ID    = "r1.0_00133.0/QCM6490.LE.1.0"
 FW_BIN_PATH    = "common/build/ufs/bin"
 
-QCM6490_FW_BUILD_ID ?= "r1.0_00131.0/QCM6490.LE.1.0"
+QCM6490_FW_BUILD_ID ?= "r1.0_00133.0/QCM6490.LE.1.0"
 QCM6490_FW_BIN_PATH ?= "common/build/ufs/bin"
-QCM6490_HLOSFW_SHA256SUM ?= "1214a6405d152d4fd319f556d5afcf173d22722efc1363ad88cef7578e9e744a"
-QCM6490_DSPSO_SHA256SUM ?= "ef97031a8b07bd8f47e02d4eca54b34e10f851d1f6b8057a97f719a38cc96db2"
+QCM6490_HLOSFW_SHA256SUM ?= "c5b28c994f36ebbc00317b29f188551789ba6843269338fb0047cf403feef459"
+QCM6490_DSPSO_SHA256SUM ?= "d1edc43ee59cda64bb32bb1f8bf0caeefa39dc3d99d812d8fb812c62ab22abd0"
 
 # Fetch a shallow mirror tarball.
 BB_GIT_SHALLOW       = "1"

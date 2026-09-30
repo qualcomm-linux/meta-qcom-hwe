@@ -7,7 +7,7 @@ DESCRIPTION = "Camx"
 
 DEPENDS += "syslog-plumber chicdk-autogen-kt glib-2.0 property-vault camx-kt virtual/libgles2 virtual/egl adrenocl qcom-fastcv-binaries protobuf-native protobuf"
 
-QCM6490_SHA256SUM = "774ddb352669e5ed14bf6a83a45669d4587ab3853b0967ee3fb422478f9b7dff"
+QCM6490_SHA256SUM = "489c5a890dfaae59509a999786c4bc5edd933aea414dd31c823a2a6318774df1"
 
 SRC_URI[qcm6490.sha256sum] = "${QCM6490_SHA256SUM}"
 

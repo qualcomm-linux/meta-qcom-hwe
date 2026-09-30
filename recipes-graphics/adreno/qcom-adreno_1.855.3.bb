@@ -12,10 +12,10 @@ RDEPENDS:${PN} += "libxcb-dri3 libxcb-present libxcb-sync"
 PROVIDES  = "  virtual/libgles1 virtual/libgles2 virtual/egl adrenocl"
 RPROVIDES:${PN} = " libegl libgles1 libgles2 adrenocl"
 
-QCM6490_SHA256SUM = "c59ebdb13029fb2a2e3870be1c862bfe194bfd905a1fb85933864d5915d3f811"
-QCS9100_SHA256SUM = "99242adf2b77096159d422d407d9dadb3bb07c6022377b2f1037622c04a79817"
-QCS8300_SHA256SUM = "694f8393d0c1d0d21c9b9816afaf86d32b5ec44c55119b4979de8a9497669edc"
-QCS615_SHA256SUM = "eb78b8b95102ddae98daf8f521e48c10f8100027bae51acde2fa78d5851f00c8"
+QCM6490_SHA256SUM = "231d7e6f14ec07b9e5b81a0c7c4e0f4d14c98c97260d97c404f4a3dfdff01983"
+QCS9100_SHA256SUM = "cb4a6d9c67decd4c99433841b22d87740bf3e8b2cfd408ae1076977b71d3c633"
+QCS8300_SHA256SUM = "d953b0db285415e6038ae760650d9907cdba8da2ccb6c743e5202071e5f0bd3f"
+QCS615_SHA256SUM = "ae4cfc6d4a5d0ad3ec0f2dd3d4a72b5dce4d430b7ed4e5d25af5a44226f87d79"
 
 SRC_URI[qcm6490.sha256sum] = "${QCM6490_SHA256SUM}"
 SRC_URI[qcs9100.sha256sum] = "${QCS9100_SHA256SUM}"
@@ -45,4 +45,3 @@ FILES:${PN}-dbg = ""
 
 
 INSANE_SKIP:${PN} = "dev-deps file-rdeps dev-so arch already-stripped"
-

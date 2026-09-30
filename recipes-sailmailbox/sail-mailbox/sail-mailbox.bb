@@ -6,7 +6,7 @@ LICENSE = "LICENSE.qcom-2"
 LIC_FILES_CHKSUM = "file://${QCOM_COMMON_LICENSE_DIR}/${LICENSE};md5=165287851294f2fb8ac8cbc5e24b02b0"
 DEPENDS += "glib-2.0 systemd linux-libc-headers pkgconfig-native cmake-native"
 
-QCS9100_SHA256SUM = "d528cbd9b5f1fb55cbfefa8ea1d9fe036cf0a4fc02bc90c1bfcbd5905827735f"
+QCS9100_SHA256SUM = "952937f61b75b37c5efed64cc431c1e888f9197ef70bb94f51fa71e242316b30"
 
 SRC_URI[qcs9100.sha256sum] = "${QCS9100_SHA256SUM}"
 
@@ -14,7 +14,7 @@ SRC_URI:append:qcs9100  = "${PBT_ARTIFACTORY}/${PBT_BUILD_ID}/${PBT_BIN_PATH}/${
 
 
 
-QCS8300_SHA256SUM = "8909ea31c6cf2aa6284ecde185292f755af7f921910255300e14c815bf5aa91d"
+QCS8300_SHA256SUM = "70c1ed65448db6d6a5f4b75ebd5ed4a54cedd8e3dd0467b9b1fafcd73bd5a70e"
 
 SRC_URI[qcs8300.sha256sum] = "${QCS8300_SHA256SUM}"
 
@@ -30,4 +30,3 @@ FILES_SOLIBSDEV = ""
 
 FILES:${PN}-bin = "image/${bindir}/sail_console_chan_app"
 FILES:${PN}-bin = "image/${bindir}/saildbg"
-

@@ -7,8 +7,8 @@ DESCRIPTION = "Sensors-test-core Library"
 
 DEPENDS += "glib-2.0 property-vault syslog-plumber protobuf diag qcom-sensors-api qcom-sensinghub qcom-sensors-utils qcom-sensors-core"
 
-QCM6490_SHA256SUM = "7d1b89c72abe24a8889fbdc46c3655c37e5438ada8cae6773df0db21467476e4"
-QCS615_SHA256SUM = "5f540c035699146d3e9dbe778fac3699e1a67fd7e656c31e8e5315d444a602bc"
+QCM6490_SHA256SUM = "c6088088333243b4c2eb61ad192f2d07f5c6fbc971e056bf9ff3fb8bc1e12565"
+QCS615_SHA256SUM = "a0c6acdb1e424264a8bab22a20e7a2f0a21ece16cb46a0e540f54e3d62fb9f2b"
 
 SRC_URI[qcm6490.sha256sum] = "${QCM6490_SHA256SUM}"
 SRC_URI[qcs615.sha256sum] = "${QCS615_SHA256SUM}"
