@@ -5,7 +5,7 @@ LIC_FILES_CHKSUM = "file://${QCOM_COMMON_LICENSE_DIR}/${LICENSE};md5=16528785129
 
 DESCRIPTION = "Securemsm library with sampleclient used to test sampleapp with qseecom driver through QSEEComApi library"
 
-DEPENDS += "minkipc securemsm-features glib-2.0 glibc linux-kernel-qcom-headers qcom-libdmabufheap"
+DEPENDS += "minkipc securemsm-features glib-2.0 linux-kernel-qcom-headers qcom-libdmabufheap"
 
 QCM6490_SHA256SUM = "e1e444bf602986cf8c3f8dd8f03de243bddd52c3ed0b60f7d8ca2eec26d7d137"
 QCS9100_SHA256SUM = "c40dc00bc5c5281225cf1d538787da0ecf7bbdde464417e14ae348fb4b910ef8"

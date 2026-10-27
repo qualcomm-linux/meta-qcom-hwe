@@ -5,7 +5,7 @@ LIC_FILES_CHKSUM = "file://${QCOM_COMMON_LICENSE_DIR}/${LICENSE};md5=16528785129
 
 DESCRIPTION = "Libraries enabling MinkIPC"
 
-DEPENDS += "glib-2.0 glibc linux-kernel-qcom-headers qcom-libdmabufheap securemsm-headers"
+DEPENDS += "glib-2.0 linux-kernel-qcom-headers qcom-libdmabufheap securemsm-headers"
 
 QCM6490_SHA256SUM = "356f54f5a513f08e68f7969bc8a7893311631eced1b07fa42d6fe8c3d6ec31b5"
 QCS9100_SHA256SUM = "ec8e061afaa0ebe762839968b5aeae3001e917b05c708abf74978effb66350e7"
